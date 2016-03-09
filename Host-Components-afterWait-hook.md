@@ -1,1 +1,1 @@
-This hook is meant to validate the Host-Components set of records. Each records must have a single unique match in the record store.
+This hook is meant to validate (And possible alter) the matches for host-components set of records. Each record must have a single unique match in the record store.
