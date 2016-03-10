@@ -10,6 +10,6 @@ This hook is meant to validate (And possible alter) the matches for host-compone
 1. The validation is successful if each record in the set has a single unique match in the record store. Otherwise the validation fails unless the option **difference.recordSet** is set and the number of extraneous records in the record set is less than or equal to the option's value.
 1. The validation fails if there are more records in the corresponding host-components set in the record store unless the option **difference.recordStore** is set and that number of extraneous records in the records store is less than or equal to the option's value.
 
-The following options apply only if the validation fails:
-- **onFail.createAsNew**: All records are created as new in the record store. No relation is set to the corresponding host-component set in the store.
-- **onFail.updateEmptyHost**: Create all records as components of the the record store host if the host has zero components.
+The following options apply only if the validation fails (These options affect the **load**-step):
+- **onFailure.createAsNew**: All records are created as new in the record store. No relation is set to the corresponding host-component set in the store.
+- **onFailure.updateEmptyHost**: Create all records as components of the the record store host if the host has zero components.
