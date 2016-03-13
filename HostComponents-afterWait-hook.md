@@ -7,7 +7,7 @@ This hook is meant to validate (And possible alter) the matches for host-compone
   1. If the record is the host, set the record store host as the match
     - The record is a host if it doesn't contain a **773**-field.
   1. If there is a one record in the corresponding record store host-components set that is not a match for any record in the set, set that record as a match
-1. If the option **findMissingByIndex** is true attempt to find matches for records based on their record id order. E.g.: `There is no match for record 124 but there are matches for records 123, 125 and their corresponding matches in the record store have ids 1500 and 1502. Therefore it is assumed that the match for record set record 124 is 1501 in the record store`
+1. If the option **findMissingByIndex** is true attempt to find matches for records based on their record id index. If there is no match for a record "between" two records's id indexes the record can be located by id, e.g.: `There is no match for record 124 but there are matches for records 123, 125 and their corresponding matches in the record store have ids 1500 and 1502. Therefore it is assumed that the match for record set record 124 is 1501 in the record store`
 1. The validation is successful if each record in the set has a single unique match in the record store. Otherwise the validation fails unless the option **difference.recordSet** is set and the number of extraneous records in the record set is less than or equal to the option's value.
 1. The validation fails if there are more records in the corresponding host-components set in the record store unless the option **difference.recordStore** is set and that number of extraneous records in the records store is less than or equal to the option's value.
 
